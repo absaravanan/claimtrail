@@ -1,6 +1,10 @@
-# Claimtrail — Open-source patent-to-product search
+# Claimtrail — Open-source patent research
 
-**Which products might use the technology described in a patent?** Enter a patent publication number and Claimtrail searches the web for matching products. It ranks the leads, quotes product manuals and specifications, and shows which parts of the patent claim still need evidence.
+**Find products that may use the technology in a patent.**
+
+Enter a patent publication number. Claimtrail searches the web and ranks the most likely matches.
+
+For each product, you can see which features the manual or specs confirm and which are still unclear. Follow the links to check the original sources.
 
 [Quick start](#quick-start) · [Watch the 24-second demo](docs/videos/claimtrail.mp4) · [Architecture](#architecture) · [MIT license](LICENSE)
 
