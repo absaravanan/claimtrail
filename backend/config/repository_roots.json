@@ -1,0 +1,9 @@
+{
+  "roots": [
+    {
+      "name": "company-repositories",
+      "path": "/github/company-repositories",
+      "scan_depth": 1
+    }
+  ]
+}

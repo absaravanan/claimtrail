@@ -1,0 +1,53 @@
+# Exclude tmp directory which contains runtime data like ClickHouse volumes
+tmp/
+tmp/*
+# Git directory
+.git/
+.gitignore
+ui/
+
+
+# Cache directories
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Node modules (if any)
+node_modules/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Test and coverage reports
+.coverage
+htmlcov/
+.pytest_cache/
+TEST*.xml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Documentation builds
+docs/_build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

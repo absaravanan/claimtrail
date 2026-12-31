@@ -1,0 +1,27 @@
+name: claimtrail-local
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: claimtrail-postgres
+    environment:
+      POSTGRES_USER: claimtrail
+      POSTGRES_PASSWORD: claimtrail-local
+      POSTGRES_DB: claimtrail
+    ports: ["127.0.0.1:5544:5432"]
+    volumes: ["claimtrail-postgres:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "claimtrail", "-d", "claimtrail", "-t", "2"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+  redis:
+    image: redis:7
+    container_name: claimtrail-redis
+    ports: ["127.0.0.1:6394:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+volumes:
+  claimtrail-postgres:
